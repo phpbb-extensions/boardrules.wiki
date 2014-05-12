@@ -90,7 +90,7 @@ The **styles** directory contains all of the **template/style/** files needed by
 
 **subsilver2/** - This directory contains style files specifically for subsilver2 (and any styles that inherit from subsilver2).
 
-**event/** - This directory contains our **template events**. These are snippets of template code that are 
+**\*/event/** - This directory contains our **template events**. These are snippets of template code that are 
 injected into phpBB's at template event locations. Template event files must be named the same as the event they are injecting for. Note that any **adm/style/** template events for the ACP will need to be located in the **all/template/event/** directory.
 
 ***
