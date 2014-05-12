@@ -1,3 +1,6 @@
+### Introduction
+This WIKI page is a guide to the directory structure and content of the Board Rules extension.
+
 #### acp/
 The **acp** directory contains two files which are responsible for our Admin Control Panel interface.
 
