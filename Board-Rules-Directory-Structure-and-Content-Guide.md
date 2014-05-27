@@ -13,7 +13,7 @@ The **acp** directory contains two files which are responsible for our Admin Con
 #### adm/
 The **adm** directory contains the template files needed for our `boardrules_module.php` in the ACP. All new template files that an extension will use for the ACP must be contained in the **adm/style/** directory, just as phpBB does.
 
-Note that any **adm/style/** template events for the ACP should be be located in the **adm/style/event/** directory.
+Note that any ACP template events for the ACP should be be located in the **adm/style/event/** directory.
 
 ***
 
